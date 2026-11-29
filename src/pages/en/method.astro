@@ -12,7 +12,7 @@ const L = (k: SourceKey, t?: string) => `<a href="${P.sources[k].url}" target="_
 const sov = coinById('sovereign');
 ---
 <PageLayout title="Gold by Carat Method: Spot Price, Fineness, Coins and Tax" description="How Gold by Carat works out metal values: the gold-api.com spot price and its time, UK legal fineness, Coinage Act weights, Royal Mint data, CGT and VAT." lang={lang} jsonLd={[articleSchema({ title: 'How Gold by Carat works out its values', description: 'Method of Gold by Carat', path: route('method', lang), lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Method', path: route('method', lang) }])]} breadcrumbs={[{ label: 'Method' }]}>
-  <header class="mb-6"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">How Gold by Carat works out its values</h1></header>
+  <header slot="bandeau"><h1 class="text-3xl font-bold text-navy-900 md:text-4xl">How Gold by Carat works out its values</h1></header>
   <div class="prose prose-slate max-w-none">
     <p>Every calculator on Gold by Carat calls one engine of pure functions, fed by a parameter file of legal standards, coin weights and tax rules, and by the spot price. No amount is typed into a page. The parameter file was last checked against its sources on {displayDate(P.retrieved_at, 'en-GB')}; it is updated by hand when a law, an HMRC rate or a Royal Mint specification changes.</p>
     <h2>1. The spot price</h2>

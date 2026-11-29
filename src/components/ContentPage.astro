@@ -32,8 +32,8 @@ const sources = [...new Set(['goldApi', ...page.sources])].map((k) => ({ name: P
 const tp = page.toolProps ?? {};
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} related={related} sources={sources} breadcrumbs={[{ label: x.nav }]}>
+  <header slot="bandeau"><h1 class="text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1></header>
   <article>
-    <h1 class="mb-2 text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1>
     <Clamp text={x.resume} lang={lang} id={`clamp-${page.id}`} label={ui.readMore} class="mb-3" />
     <div {...(page.kind === 'outil' ? { 'data-outil': '' } : {})} class="mb-8">
       <Tool client:load tool={page.tool} idp={page.id.slice(0, 3)} {...tp} />

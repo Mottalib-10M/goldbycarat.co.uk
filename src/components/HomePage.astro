@@ -27,6 +27,7 @@ const sources = ['goldApi', 'hallmarkSch1', 'hallmarkSch2', 'ukWeights', 'coinag
 const cats = navCategories(lang, false);
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources}>
+  <header slot="bandeau">
   <h1 class="mb-1 text-[1.6rem] font-bold leading-tight text-navy-900 sm:text-3xl">{x.h1}</h1>
   <p class="mb-3 text-navy-700">{x.lead}</p>
   {/* 2026-11-10 (testeur de 61 ans) : « Inherited some gold? » était le 3e de quatre liens sous le résultat. Portes
@@ -34,6 +35,7 @@ const cats = navCategories(lang, false);
   <nav aria-label="Start from your situation" class="mb-3 grid grid-cols-2 gap-2 text-sm font-medium" data-chrome>
     {[[route('inherited', lang), 'I inherited some jewellery'], [route('offer', lang), 'I have an offer to check'], [route('scrap', lang), 'Several pieces, mixed carats'], [route('sovereign', lang), 'Gold coins (sovereigns)']].map(([h, l]) => <a href={h} class="flex min-h-[44px] items-center rounded-lg border border-accent-300 bg-accent-50 px-3 py-1.5 leading-snug text-navy-900 hover:border-accent-500">{l} →</a>)}
   </nav>
+  </header>
   <div class="mb-8"><Tool client:load tool="board" idp="b" ct={9} grams={10} /></div>
   <Clamp text={x.resume} lang={lang} id="clamp-home" label={ui.readMore} class="mb-8" />
   <div class="prose prose-slate max-w-none">

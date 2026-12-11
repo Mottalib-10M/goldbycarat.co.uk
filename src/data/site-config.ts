@@ -10,7 +10,8 @@ export const CURRENCY = 'GBP';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-07';
+// Date du dernier commit de contenu, écrite par scripts/date-maj.mjs au prebuild (MASTERFACTORY IV.8.2).
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of UK gold and silver value calculators, not a gold buyer or a dealer"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners publishes Gold by Carat, which turns the live ounce price into the metal value of British hallmarked gold and silver: 9ct, 18ct and 22ct by the fineness the Hallmarking Act 1973 sets, sovereigns by the weights in the Coinage Act 1971, Britannias by Royal Mint specifications. It checks what share of the metal a buyer's offer pays, and sets out Capital Gains Tax and VAT as HMRC publishes them. It buys, sells and stores nothing, and no buyer or dealer pays for a mention."};
